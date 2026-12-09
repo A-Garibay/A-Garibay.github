@@ -1,1 +1,0 @@
-# A-Garibay.github.io
